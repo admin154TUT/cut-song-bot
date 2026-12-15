@@ -2,6 +2,13 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@SunoTextBot-2CA5E0?logo=telegram)](https://t.me/SunoTextBot?start=s_gh)
 
+> **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
+>
+> **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
+>
+> Independent project. Not affiliated with Suno AI.
+
+
 **Cut Song** (@SunoTextBot) cuts a fragment from any track: send a file or a link and a range like `0:45-1:15` — get the clip back. Useful for Reels, Shorts, stories and ringtones.
 
 **Bot:** [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-obrezka.html
