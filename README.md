@@ -272,7 +272,7 @@ MP3 придёт файлом в чат — сохраните его в «Фа�
 - Works with long audio
 - Free
 
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
 
 ## FAQ
 
