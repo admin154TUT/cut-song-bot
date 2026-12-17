@@ -1,4 +1,4 @@
-# Cut Song — обрезать песню в Telegram
+# Обрезать песню, музыку — онлайн бесплатно — @SunoTextBot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@SunoTextBot-2CA5E0?logo=telegram)](https://t.me/SunoTextBot?start=s_gh_readme)
 
